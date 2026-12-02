@@ -9,7 +9,7 @@ Insights and recommendations are provided on the following key areas:
 * Category 4: Money Transfers & P2P Channel Adoption
 * Category 5: Recharge & Utility Bills Performance
 
-The dataset (`Data/Processed/Phonepe-Final-Dataset.xlsx`) was transformed using Power Query and DAX measures before being visualized in Power BI, featuring a custom PhonePe purple theme, interactive date-range slicers, and seamless page-navigation buttons across all five views.
+The dataset (`Data/Processed/Phonepe-Final-Dataset.xlsx`) was transformed using Power Query before being visualized in Power BI, featuring a custom PhonePe purple theme, interactive date-range slicers, and seamless page-navigation buttons across all five views.
 
 ## Dataset Description
 The data model centers on the cleaned PhonePe transaction workbook (`Data/Processed/Phonepe-Final-Dataset.xlsx`), capturing user attributes, transaction statuses, failure reasons, and sub-category breakdowns across four core financial services.
@@ -23,7 +23,7 @@ The data model centers on the cleaned PhonePe transaction workbook (`Data/Proces
 * **Total Transactions:** Count of all payment attempts (`300K` transactions between January 1, 2024 and December 30, 2024).
 * **Total Amount:** Cumulative transaction value (`3,333M` across all services).
 * **Successful vs. Failed Transactions:** Count and percentage split of completed payments (`288K` / `96.0%`) versus failed attempts (`12K` / `4.0%`).
-* **Monthly & Sub-Category Amount:** Dynamic DAX aggregations tracking `Date VS Amount` trends and service-level contribution across interactive date slicers.
+* **Monthly & Sub-Category Amount:** Dynamic tracking `Date VS Amount` trends and service-level contribution across interactive date slicers.
 
 ![PhonePe Home Overview](visuals/01_home_overview.png)
 
@@ -79,5 +79,5 @@ Based on these insights, the following recommendations are put forth:
 ### Assumptions
 
 * Data completeness and accuracy from the cleaned dataset (`Data/Processed/Phonepe-Final-Dataset.xlsx`) are assumed post-preprocessing.
-* All Key Performance Indicators (KPIs) and DAX measures reflect the **January 1, 2024 – December 30, 2024** reporting window selected in the dashboard slicer without external imputation.
+* All Key Performance Indicators (KPIs) reflect the **January 1, 2024 – December 30, 2024** reporting window selected in the dashboard slicer without external imputation.
 * Failure reason percentages on individual service tabs reflect the share of failed transactions within each specific vertical rather than total platform transactions.
